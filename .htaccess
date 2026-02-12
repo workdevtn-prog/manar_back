@@ -1,0 +1,3 @@
+<FilesMatch "(^\.env|\.log|\.ini|\.yaml|\.yml|\.json|composer\.(json|lock)|package(-lock)?\.json|yarn\.lock)$">
+    Require all denied
+</FilesMatch>
